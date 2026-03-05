@@ -1,0 +1,10 @@
+services:
+-type:web
+name invoicagh-api
+env: node
+buildCommand: npm install
+startCommand: node invoicagh-server.js
+disk:
+name: invoicagh-data
+mountPath: /data
+sizeGB: 1
